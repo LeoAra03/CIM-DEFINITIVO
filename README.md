@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  Proyecto de titulación · Ingeniería Civil en Informática
+  Proyecto de Tesis - 
 
-  Universidad del Bío-Bío · <strong>Leonardo Araya</strong>
+  Universidad del Bío-Bío · <strong></strong>
 </p>
 
 ---

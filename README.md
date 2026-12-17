@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Proyecto de Tesis - 
+  Proyecto de Tesis 
 
   Universidad del Bío-Bío · <strong></strong>
 </p>
@@ -145,11 +145,6 @@ The full continuous integration workflow is defined in
 - `web-preview/` is a static reference and does not replace the Android
   applications.
 
-## Autoría
-
-Trabajo desarrollado por Leonardo Araya para optar al título de Ingeniería Civil
-en Informática de la Universidad del Bío-Bío. La asistencia de herramientas de IA
-en la implementación está documentada en [docs/AUDIT.md](docs/AUDIT.md).
 
 ## Licencia
 
